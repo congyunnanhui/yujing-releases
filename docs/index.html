@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="application-url" content="https://congyunnanhui.github.io/yujing-releases">
-  <title>语境 · 游戏语音实时翻译</title>
+  <title>语境 · 全游戏实时语音同传与单机屏幕翻译</title>
   <style>
     :root{color-scheme:dark;--bg:#141416;--nav:#1C1C1E;--card:#202023;--line:#2C2C2F;--text:#F5F5F7;--muted:#98989D;--weak:#636366;--blue:#0A84FF;--blue-hover:#2997FF;--green:#30D158}
     *{box-sizing:border-box}
@@ -53,8 +53,6 @@
     summary:after{content:"+";color:var(--muted);font-size:18px}
     details[open] summary:after{content:"−"}
     details p{margin:10px 0 0;font-size:13px;color:var(--muted)}
-    .component{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;font-size:13px;color:var(--muted)}
-    .component a{color:var(--blue);text-decoration:underline}
     footer{border-top:1px solid var(--line);color:var(--weak);padding:26px 0 36px;font-size:13px}
     footer .wrap{display:flex;gap:22px;flex-wrap:wrap}
     footer a:hover{color:var(--text)}
@@ -71,17 +69,17 @@
 
   <main class="wrap hero">
     <div>
-      <h1>国际服队友说什么，<br>屏幕上直接出中文</h1>
-      <p class="subtitle">面向《无畏契约》等国际服游戏的实时语音字幕工具，支持日 / 英 / 中低延迟互译。</p>
+      <h1>任意游戏、12 国语言，<br>语音文字一秒全懂</h1>
+      <p class="subtitle">面向外服联机与单机游戏的实时语音同传 + 屏幕文字翻译工具，支持中/英/日/韩/俄/泰/越/印尼/法/德/西/葡 12 语种双向互译。</p>
       <ul class="features">
-        <li>免驱动安装：无需虚拟声卡、无需管理员权限、无需重启电脑</li>
-        <li>多游戏进程采集：内置无畏契约 / CS2 / Apex / OW2 / PUBG 词库并自动排除音乐与聊天软件</li>
-        <li>2–3 条滚动字幕流 + 上下文联想 + Alt+Q 快捷报点板（支持白色/深色/自定义界面与字幕背景）</li>
-        <li>随游戏自动启停、独占全屏预警，仅在语音翻译时计时，沉默不扣费、无自动续费</li>
+        <li>任意游戏与软件即点即译：免驱动自动扫描运行中程序，内置瓦罗兰特 / CS2 / Apex / OW2 / PUBG 词库与 3 档场景模式</li>
+        <li>单机屏幕文字翻译：Alt+X 框选即译菜单与装备属性，Alt+Z 锁定 RPG / Galgame 对话框自动追翻（静止零扣费）</li>
+        <li>2–3 条滚动字幕流 + 无底框纯字模式 + Alt+Q 快捷报点板（支持浅色/深色/自定义壁纸主题）</li>
+        <li>仅在有效人声或画面文字变化时计费，沉默与静止阅读零扣费、无自动续费</li>
       </ul>
-      <a class="download" href="https://github.com/congyunnanhui/yujing-releases/releases/download/v1.0.0/yujing-1.0.0-setup.exe" download>下载 Windows 客户端 v1.0.0</a>
+      <a class="download" href="https://github.com/congyunnanhui/yujing-releases/releases/download/v1.1.0/yujing-1.1.0-setup.exe" download>下载 Windows 客户端 v1.1.0</a>
       <p class="meta">Windows 10 (2004+) / Windows 11 64 位 ｜ 安装包约 28 MB ｜ 需要联网</p>
-      <p class="fine">不注入游戏进程、不读写游戏内存、不修改游戏文件 ｜ SHA-256：6bc984bbea3aa588…</p>
+      <p class="fine">不注入游戏进程、不读写游戏内存、不修改游戏文件 ｜ SHA-256：1898677e11c12640…</p>
     </div>
     <div class="preview" aria-hidden="true">
       <div class="preview-bar"><span>游戏内滚动悬浮字幕示例</span><span>默认鼠标穿透 · 静默自动隐去</span></div>
@@ -99,33 +97,33 @@
     <h2>三步上手</h2>
     <div class="steps">
       <article class="card"><h3>01  安装即用</h3><p>双击安装包，无需管理员权限与重启。若出现系统安全提示，点击「更多信息」→「仍要运行」。</p></article>
-      <article class="card"><h3>02  游戏设为窗口化全屏</h3><p>在《无畏契约》显示设置中选择「窗口化全屏」，确保悬浮字幕置顶可见，且默认开启鼠标穿透不干扰操作。</p></article>
-      <article class="card"><h3>03  一键开始翻译</h3><p>在工作台选择语言与线路并点击「开始翻译」，首次使用可领试用额度，也可登录账号兑换激活码。</p></article>
+      <article class="card"><h3>02  游戏设为窗口化全屏</h3><p>在游戏视频设置中选择「窗口化全屏」，确保悬浮字幕置顶可见，且单机框选翻译可正常抓取画面。</p></article>
+      <article class="card"><h3>03  语音 / 单机一键开译</h3><p>联机选好语言与场景点「开始翻译」；玩外语单机无需开语音，直接按 Alt+X 框选菜单或 Alt+Z 锁定剧情框自动追翻。</p></article>
     </div>
   </div></section>
 
   <section id="pricing"><div class="wrap">
     <h2>预付时长包</h2>
     <div class="plans">
-      <article class="card"><div class="plan-tag">10 小时</div><div class="plan-price">¥39</div><p>约 120 局 · ¥3.9 / 时 · 12 个月有效</p></article>
-      <article class="card plan-rec"><div class="plan-tag">30 小时 · 推荐</div><div class="plan-price">¥99</div><p>约 360 局 · ¥3.3 / 时 · 12 个月有效</p></article>
-      <article class="card"><div class="plan-tag">60 小时</div><div class="plan-price">¥169</div><p>约 720 局 · ¥2.8 / 时 · 12 个月有效</p></article>
+      <article class="card"><div class="plan-tag">10 小时</div><div class="plan-price">¥39</div><p>约 120 局语音 / 36,000 屏文字 · 12 个月有效</p></article>
+      <article class="card plan-rec"><div class="plan-tag">30 小时 · 推荐</div><div class="plan-price">¥99</div><p>约 360 局语音 / 108,000 屏文字 · 12 个月有效</p></article>
+      <article class="card"><div class="plan-tag">60 小时</div><div class="plan-price">¥169</div><p>约 720 局语音 / 216,000 屏文字 · 12 个月有效</p></article>
     </div>
-    <p class="meta" style="margin-top:16px">按每局约 5 分钟有效语音估算；当前内测阶段通过激活码兑换时长，无自动续费。</p>
+    <p class="meta" style="margin-top:16px">语音与单机屏幕文字共用同一套时长余额；当前内测阶段通过激活码兑换时长，无自动续费。</p>
   </div></section>
 
   <section id="faq"><div class="wrap">
     <h2>常见问题</h2>
     <div class="faq">
       <details><summary>游戏内看不到悬浮字幕怎么办？</summary><p>请确认游戏显示模式为「窗口化全屏」（独占全屏会遮挡置顶窗口），并检查未按隐藏快捷键（默认 Alt+H）。</p></details>
+      <details><summary>单机游戏怎么翻译外语剧情对话框和装备菜单？</summary><p>无需开启语音翻译：按 Alt+X 拖选屏幕上任意菜单、道具或技能说明即可约 0.6 秒出中文；玩 JRPG / Galgame / 欧美单机时按 Alt+Z 框选底部对话框开启自动追翻，仅在文字翻页变化并稳定后触发一次（扣 1 秒余额），静止阅读期间零请求、零扣费。</p></details>
       <details><summary>为什么一局游戏只消耗几分钟时长？</summary><p>服务端按检测到人声并转发识别的片段计时，对局中的沉默阶段不计费；若遇非队友角色台词，可开启「过滤游戏角色固定播报」。</p></details>
-      <details><summary>想要彻底分离枪声和队友语音（只翻译队友）怎么办？</summary><p>默认免驱动模式已能排除电脑上的其他软件声音；如需彻底隔离游戏枪声与角色台词，可自愿从 <a href="https://www.vb-cable.com" style="color:var(--blue);text-decoration:underline">VB-Audio 官网</a> 安装第三方 VB-CABLE 虚拟声卡，在「翻译与音频」切为「纯队友语音隔离」，并在游戏内将「语音聊天 → 输出设备」设为 CABLE Input（Windows 默认播放设备保持你的耳机），点击「测试隔离通道」1 秒即可自检通断。</p></details>
+      <details><summary>想要彻底分离枪声和队友语音（只翻译队友）怎么办？</summary><p>默认免驱动模式已能自动扫描并只抓目标游戏进程；如需彻底隔离枪声与角色台词，可自愿从 <a href="https://www.vb-cable.com" style="color:var(--blue);text-decoration:underline">VB-Audio 官网</a> 安装第三方 VB-CABLE 虚拟声卡，在「翻译与音频」切为「纯队友语音隔离」，并在游戏内将「语音聊天 → 输出设备」设为 CABLE Input（Windows 默认播放设备保持你的耳机），点击「测试隔离通道」1 秒即可自检通断。</p></details>
       <details><summary>开了 Clash / VPN 或加速器后提示无法连接网关怎么办？</summary><p>请关闭代理软件的 TUN 模式，或在规则/分流中添加直连规则 <code>IP-CIDR,39.97.241.50/32,DIRECT</code>（或排除 <code>语境.exe</code>），软件工作台也支持一键复制该直连规则。</p></details>
-      <details><summary>不想开麦怎么快速跟外服队友报点？</summary><p>按下全局快捷键 Alt+Q 可在局内一键呼出「快捷报点」浮层，点击短语即 0 计费复制纯日语或英语（游戏内直接 Ctrl+V），日语同时在悬浮窗附带罗马音跟读。</p></details>
-      <details><summary>会不会导致游戏封号？</summary><p>本软件仅通过 Windows 公开音频接口采集声音并展示独立置顶字幕窗口，不注入游戏进程、不读写游戏内存、不修改游戏文件。</p></details>
+      <details><summary>会不会导致游戏封号？</summary><p>本软件仅通过 Windows 公开音频接口与桌面框选截图工作，并展示独立置顶字幕窗口，不注入游戏进程、不读写游戏内存、不修改游戏文件。</p></details>
     </div>
   </div></section>
 
-  <footer><div class="wrap"><a href="LICENSE.txt">软件许可与隐私协议</a><a href="mailto:3179008770@qq.com">联系邮箱</a><span>语境 v1.0.0</span></div></footer>
+  <footer><div class="wrap"><a href="LICENSE.txt">软件许可与隐私协议</a><a href="mailto:3179008770@qq.com">联系邮箱</a><span>语境 v1.1.0</span></div></footer>
 </body>
 </html>
