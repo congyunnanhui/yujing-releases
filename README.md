@@ -8,19 +8,21 @@
 
 ## 下载安装
 
-- **最新正式版**：[**点击前往 Releases 下载 v1.1.0 Windows 安装包（64 位 · 约 28 MB）**](https://github.com/congyunnanhui/yujing-releases/releases/latest)
+- **最新正式版**：[**点击前往 Releases 下载 v1.1.1 Windows 安装包（64 位 · 约 28 MB）**](https://github.com/congyunnanhui/yujing-releases/releases/latest)
 - **官方下载页（HTTPS）**：https://congyunnanhui.github.io/yujing-releases/
 - **1 分钟极简上手指南**：[查看上手指南与常见问题](docs/guide.md)
 
 | 文件名 | 版本 | 系统要求 | SHA-256 校验值 |
 |---|---|---|---|
-| `yujing-1.1.0-setup.exe` | `v1.1.0` | Windows 10 (2004+) / Windows 11 64 位 | `1898677e11c12640cd1d1a1d4318d3cb5f19cae296988e9738eb69eebaaa6559` |
+| `yujing-1.1.1-setup.exe` | `v1.1.1` | Windows 10 (2004+) / Windows 11 64 位 | `226afa33a560b0df8a0cfcec01fed4bef1bfa2085c977dfa9c24efe0a6efc7a9` |
 
 > **安全说明**：免驱动安装、无需管理员权限、无需重启；**不注入游戏进程、不读写游戏内存、不修改游戏文件**。首次运行若出现 Windows SmartScreen 提醒，点「更多信息 → 仍要运行」即可。
 
 ---
 
-## v1.1.0 核心特性
+## v1.1.1 修复与核心特性
+
+- **v1.1.1 稳定性热修复**：彻底修复安装版首次点击「开始翻译」无响应或不出字幕的问题，支持连续「结束 → 重开」自动排队接续、快语速跨句终稿补全、事件轮询异常自愈与等待游戏启动静音帧保活。
 
 - **12 国语言双向任意互译**：原生支持 **中文 / 英语 / 日语 / 韩语 / 俄语 / 泰语 / 越南语 / 印尼语 / 法语 / 德语 / 西班牙语 / 葡萄牙语** 实时听译与「按住说中文」双向目标语种，全面覆盖日服、韩服、亚服、CS2 俄服与欧美服。
 - **任意游戏 / 软件即点即译 + 3 档场景模式**：
